@@ -17,7 +17,7 @@
     "@kong-ui-public/split-pane": "^0.5.21",
     "@kong/icons": "^1.65.0",
     "@kong/kongponents": "^9.66.19",
-    "@kong/spec-renderer": "^1.118.0",
+    "@kong/spec-renderer": "^1.119.4",
     "@stoplight/spectral-core": "^1.24.0",
     "@stoplight/spectral-ruleset-bundler": "^1.8.0",
     "@vueuse/core": "^14.4.0",
@@ -57,7 +57,7 @@
     "stylelint-config-recommended-vue": "^1.6.1",
     "stylelint-order": "^8.1.2",
     "typescript": "^5.9.3",
-    "vite": "^8.3.0",
+    "vite": "^8.3.3",
     "vite-plugin-vue-devtools": "^8.2.1",
     "vitest": "^5.1.0",
     "vue-tsc": "^3.3.14"
