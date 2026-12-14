@@ -17,7 +17,7 @@
     "@kong-ui-public/split-pane": "^0.5.21",
     "@kong/icons": "^1.64.0",
     "@kong/kongponents": "^9.66.19",
-    "@kong/spec-renderer": "^1.117.11",
+    "@kong/spec-renderer": "^1.118.0",
     "@stoplight/spectral-core": "^1.24.0",
     "@stoplight/spectral-ruleset-bundler": "^1.8.0",
     "@vueuse/core": "^14.4.0",
