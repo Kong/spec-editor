@@ -81,8 +81,7 @@
   "type": "module",
   "version": "0.0.0",
   "volta": {
-    "node": "24.22.2",
-    "pnpm": "11.28.10"
+    "node": "24.22.2"
   },
-  "packageManager": "pnpm@11.28.10"
+  "packageManager": "pnpm@12.25.1"
 }
