@@ -36,10 +36,10 @@ importers:
     dependencies:
       '@kong-ui-public/split-pane':
         specifier: ^0.5.21
-        version: 0.5.21(@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(@kong/icons@1.64.0(vue@3.5.45(typescript@5.9.3)))(@kong/kongponents@9.66.19(@vue/test-utils@2.5.1(@vue/compiler-dom@3.5.45)(@vue/server-renderer@3.5.45)(vue@3.5.45(typescript@5.9.3)))(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))
+        version: 0.5.21(@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.45(typescript@5.9.3)))(@kong/kongponents@9.66.19(@vue/test-utils@2.5.1(@vue/compiler-dom@3.5.45)(@vue/server-renderer@3.5.45)(vue@3.5.45(typescript@5.9.3)))(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))
       '@kong/icons':
-        specifier: ^1.64.0
-        version: 1.64.0(vue@3.5.45(typescript@5.9.3))
+        specifier: ^1.65.0
+        version: 1.65.0(vue@3.5.45(typescript@5.9.3))
       '@kong/kongponents':
         specifier: ^9.66.19
         version: 9.66.19(@vue/test-utils@2.5.1(@vue/compiler-dom@3.5.45)(@vue/server-renderer@3.5.45)(vue@3.5.45(typescript@5.9.3)))(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))
@@ -72,14 +72,14 @@ importers:
         specifier: ^2.2.2
         version: 2.2.2
       '@kong/design-tokens':
-        specifier: ^3.5.3
-        version: 3.5.3
+        specifier: ^3.6.0
+        version: 3.6.0
       '@kong/eslint-config-kong-ui':
         specifier: 1.8.1
         version: 1.8.1(@typescript-eslint/parser@8.62.0(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
       '@kong/stylelint-plugin-design-tokens':
-        specifier: ^2.0.3
-        version: 2.0.3(stylelint@17.15.0(supports-color@10.2.2)(typescript@5.9.3))
+        specifier: ^2.1.0
+        version: 2.1.0(stylelint@17.15.0(supports-color@10.2.2)(typescript@5.9.3))
       '@shikijs/monaco':
         specifier: ^4.6.0
         version: 4.6.0
@@ -731,8 +731,8 @@ packages:
       '@kong/kongponents': ^9.64.0
       vue: ^3.5.35
 
-  '@kong/design-tokens@3.5.3':
-    resolution: {integrity: sha512-wduCYnjcv9NKMEB1LVm8N0FfwUmidTo6PGAN8p6ae9SiZoT2INgYddT4t9KY5f/7LaubSiWSmiEVxXJR+ABDBA==}
+  '@kong/design-tokens@3.6.0':
+    resolution: {integrity: sha512-DSdMDw+vf/qie5jjhPIhzqNU/yCKtUlMNuyPRM+ApuZb/oWZJGnZcbYvC1dpYTDbnTQZ30qQkvmXIFaO0KA0Jg==}
     engines: {node: '>=20.19.5', pnpm: '>=10.28.2'}
 
   '@kong/eslint-config-kong-ui@1.8.1':
@@ -750,12 +750,6 @@ packages:
     peerDependenciesMeta:
       vue-eslint-parser:
         optional: true
-
-  '@kong/icons@1.64.0':
-    resolution: {integrity: sha512-OQWI1OtVFD0qA1ngDOVnCmK2EFUbtjCcyqG8S8y0rPI+9dQNVw/3kXO2yargA0deu4JdDMb3+KsP5WaoKuGFTA==}
-    engines: {node: '>=18.17.0', pnpm: '>=10.28.2'}
-    peerDependencies:
-      vue: '>= 3.3.4 < 4'
 
   '@kong/icons@1.65.0':
     resolution: {integrity: sha512-+MCaVk85TJLW36897LBh1Pj9TfmEnX2cna9ac6GkUDK+SP9YjQSfXTK52Ek6MVbj7r0Kc6Jkiu7hNZHkU5sECw==}
@@ -778,8 +772,8 @@ packages:
     peerDependencies:
       vue: '>= 3.3.13 < 4'
 
-  '@kong/stylelint-plugin-design-tokens@2.0.3':
-    resolution: {integrity: sha512-gQjshb59P0AEH5Y0Fa+rphgBEtXVwcxN/BNFPMv1alpCL2VQvM9w30HhNTM/m5by7P5uQdcxa9uStkYvZLXebQ==}
+  '@kong/stylelint-plugin-design-tokens@2.1.0':
+    resolution: {integrity: sha512-Z6f9i0c1RmkrNd9vEkHmyQnYZRbfSt/zF/g42pMwBwqqeY7IpLY/kXEy6Dk+yyuRW1FYyL5EqmOyIHNO4fIq+A==}
     engines: {node: '>=20.19.5', pnpm: '>=10.28.2'}
     peerDependencies:
       stylelint: '>=14.0.0'
@@ -5295,15 +5289,15 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@kong-ui-public/split-pane@0.5.21(@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(@kong/icons@1.64.0(vue@3.5.45(typescript@5.9.3)))(@kong/kongponents@9.66.19(@vue/test-utils@2.5.1(@vue/compiler-dom@3.5.45)(@vue/server-renderer@3.5.45)(vue@3.5.45(typescript@5.9.3)))(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))':
+  '@kong-ui-public/split-pane@0.5.21(@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.45(typescript@5.9.3)))(@kong/kongponents@9.66.19(@vue/test-utils@2.5.1(@vue/compiler-dom@3.5.45)(@vue/server-renderer@3.5.45)(vue@3.5.45(typescript@5.9.3)))(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))':
     dependencies:
       '@kong-ui-public/i18n': 2.5.1(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3))
-      '@kong/icons': 1.64.0(vue@3.5.45(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.45(typescript@5.9.3))
       '@kong/kongponents': 9.66.19(@vue/test-utils@2.5.1(@vue/compiler-dom@3.5.45)(@vue/server-renderer@3.5.45)(vue@3.5.45(typescript@5.9.3)))(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))
       '@vueuse/core': 14.4.0(vue@3.5.45(typescript@5.9.3))
       vue: 3.5.45(typescript@5.9.3)
 
-  '@kong/design-tokens@3.5.3': {}
+  '@kong/design-tokens@3.6.0': {}
 
   '@kong/eslint-config-kong-ui@1.8.1(@typescript-eslint/parser@8.62.0(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)':
     dependencies:
@@ -5333,10 +5327,6 @@ snapshots:
     optionalDependencies:
       vue-eslint-parser: 10.4.1(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)
 
-  '@kong/icons@1.64.0(vue@3.5.45(typescript@5.9.3))':
-    dependencies:
-      vue: 3.5.45(typescript@5.9.3)
-
   '@kong/icons@1.65.0(vue@3.5.45(typescript@5.9.3))':
     dependencies:
       vue: 3.5.45(typescript@5.9.3)
@@ -5344,7 +5334,7 @@ snapshots:
   '@kong/kongponents@9.66.19(@vue/test-utils@2.5.1(@vue/compiler-dom@3.5.45)(@vue/server-renderer@3.5.45)(vue@3.5.45(typescript@5.9.3)))(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))':
     dependencies:
       '@floating-ui/vue': 1.1.11(vue@3.5.45(typescript@5.9.3))
-      '@kong/icons': 1.64.0(vue@3.5.45(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.45(typescript@5.9.3))
       '@popperjs/core': 2.11.8
       date-fns: 2.30.0
       date-fns-tz: 2.0.1(date-fns@2.30.0)
@@ -5402,7 +5392,7 @@ snapshots:
       - encoding
       - utf-8-validate
 
-  '@kong/stylelint-plugin-design-tokens@2.0.3(stylelint@17.15.0(supports-color@10.2.2)(typescript@5.9.3))':
+  '@kong/stylelint-plugin-design-tokens@2.1.0(stylelint@17.15.0(supports-color@10.2.2)(typescript@5.9.3))':
     dependencies:
       stylelint: 17.15.0(supports-color@10.2.2)(typescript@5.9.3)
 
