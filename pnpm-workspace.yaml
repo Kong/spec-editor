@@ -31,6 +31,9 @@ overrides:
   cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
   source-map-js@>=1.0.0 <1.2.2: ^1.2.2
   vite@>=8.3.0 <=8.3.2: ^8.3.3
+  '@stoplight/spectral-rulesets@<1.23.1': ^1.23.1
+  # spectral-rulesets only asks for spectral-formats ^1.8.1, which has no oas3_2 format
+  '@stoplight/spectral-formats@>=1.8.1 <1.9.0': ^1.9.0
 strictPeerDependencies: false
 autoInstallPeers: true
 sideEffectsCache: false # Ensure the postinstall script of the lefthook package is executed and hooks are installed'
