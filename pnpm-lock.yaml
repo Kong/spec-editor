@@ -50,8 +50,8 @@ importers:
         specifier: ^9.66.19
         version: 9.66.19(@vue/test-utils@2.5.1(@vue/compiler-dom@3.5.45)(@vue/server-renderer@3.5.45)(vue@3.5.45(typescript@5.9.3)))(vue-router@4.5.0(vue@3.5.45(typescript@5.9.3)))(vue@3.5.45(typescript@5.9.3))
       '@kong/spec-renderer':
-        specifier: ^1.119.4
-        version: 1.119.4(vue@3.5.45(typescript@5.9.3))
+        specifier: ^1.120.0
+        version: 1.120.0(vue@3.5.45(typescript@5.9.3))
       '@stoplight/spectral-core':
         specifier: ^1.24.0
         version: 1.24.1
@@ -771,8 +771,8 @@ packages:
       vue: '>= 3.5.0 < 4'
       vue-router: 4 || 5
 
-  '@kong/spec-renderer@1.119.4':
-    resolution: {integrity: sha512-jmJCOa5LhATEJZRRuTPIVUhQSLoy0dAMl45pExojDLOgeRvNq5iJSeOyqd03jEc9h9yjii5OdZI0Ccuw8aAFSg==}
+  '@kong/spec-renderer@1.120.0':
+    resolution: {integrity: sha512-orE0shsXPM9vrCnN5vDGib3dfVvrj5bDGi3aWZScr7GNLS4IiahmSY2xKZIYBBl+wLVPrXMG57Yxek67Nezdtw==}
     engines: {node: '>=22.12.0'}
     hasBin: true
     peerDependencies:
@@ -5376,7 +5376,7 @@ snapshots:
       - solid-js
       - svelte
 
-  '@kong/spec-renderer@1.119.4(vue@3.5.45(typescript@5.9.3))':
+  '@kong/spec-renderer@1.120.0(vue@3.5.45(typescript@5.9.3))':
     dependencies:
       '@apidevtools/json-schema-ref-parser': 14.0.3
       '@asyncapi/avro-schema-parser': 3.1.0(@asyncapi/parser@3.6.6)
