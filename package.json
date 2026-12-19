@@ -14,7 +14,7 @@
     }
   },
   "dependencies": {
-    "@kong-ui-public/split-pane": "^0.5.21",
+    "@kong-ui-public/split-pane": "^0.6.11",
     "@kong/icons": "^1.65.0",
     "@kong/kongponents": "^9.66.19",
     "@kong/spec-renderer": "^1.120.0",
