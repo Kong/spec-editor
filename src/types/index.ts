@@ -1,3 +1,20 @@
+export interface SpecRendererTheme {
+  /**
+   * The theme value, used as the `data-spec-renderer-theme` attribute value.
+   * An empty string means the default (unthemed) renderer.
+   */
+  value: string
+  /**
+   * The label displayed in the UI for this theme.
+   */
+  label: string
+  /**
+   * Optional. If set, the theme is designed for this color mode, and the matching
+   * `@kong/design-tokens` semantic theme (e.g. `classic-night`) is applied alongside it.
+   */
+  colorMode?: 'light' | 'dark'
+}
+
 export interface ApiDocOption {
   /*
   * The property name used in the options object.

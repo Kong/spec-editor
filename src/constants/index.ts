@@ -1,4 +1,4 @@
-import type { ApiDocOption } from '@/types'
+import type { ApiDocOption, SpecRendererTheme } from '@/types'
 
 export const API_DOC_OPTIONS: ApiDocOption[] = [
   {
@@ -45,5 +45,64 @@ export const API_DOC_OPTIONS: ApiDocOption[] = [
     description: 'Control the visibility of navigation buttons in the API documentation interface.',
     defaultValue: true,
     inverted: true,
+  },
+]
+
+// The sample themes shipped with the spec-renderer sandbox (Kong/spec-renderer sandbox/themes).
+// Their stylesheets live in src/styles/themes, keyed by `data-spec-renderer-theme`.
+export const SPEC_RENDERER_THEMES: SpecRendererTheme[] = [
+  {
+    value: '',
+    label: 'Default',
+  },
+  {
+    value: 'aurora',
+    label: 'Aurora',
+    colorMode: 'light',
+  },
+  {
+    value: 'blueprint',
+    label: 'Blueprint',
+    colorMode: 'light',
+  },
+  {
+    value: 'contrast',
+    label: 'Contrast',
+    colorMode: 'light',
+  },
+  {
+    value: 'ember',
+    label: 'Ember',
+    colorMode: 'light',
+  },
+  {
+    value: 'harbor',
+    label: 'Harbor',
+    colorMode: 'light',
+  },
+  {
+    value: 'midnight',
+    label: 'Midnight',
+    colorMode: 'light',
+  },
+  {
+    value: 'nebula',
+    label: 'Nebula (dark)',
+    colorMode: 'dark',
+  },
+  {
+    value: 'sage',
+    label: 'Sage',
+    colorMode: 'light',
+  },
+  {
+    value: 'slate',
+    label: 'Slate (dark)',
+    colorMode: 'dark',
+  },
+  {
+    value: 'terminal',
+    label: 'Terminal (dark)',
+    colorMode: 'dark',
   },
 ]
