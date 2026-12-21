@@ -139,32 +139,38 @@
             </h2>
           </template>
           <template #right>
+            <ThemeSelector />
             <SettingsModal />
           </template>
         </SplitToolbar>
-        <KSkeleton
-          v-if="isLoading"
-          hide-progress
-          type="fullscreen-kong"
-        />
-        <SpecRenderer
-          v-show="!isCleared && !isLoading"
-          class="spec-renderer"
-          :control-address-bar="true"
-          document-scrolling-container=".split-pane-right"
-          :spec="specText"
-          v-bind="options"
-        />
-        <KEmptyState
-          v-show="isCleared"
-          class="editor-container-state"
-          message="	Paste or upload an API specification to generate documentation."
-          title="API documentation"
+        <div
+          v-bind="themeAttributes"
+          class="spec-preview-container"
         >
-          <template #icon>
-            <VisibilityIcon decorative />
-          </template>
-        </KEmptyState>
+          <KSkeleton
+            v-if="isLoading"
+            hide-progress
+            type="fullscreen-kong"
+          />
+          <SpecRenderer
+            v-show="!isCleared && !isLoading"
+            class="spec-renderer"
+            :control-address-bar="true"
+            document-scrolling-container=".split-pane-right"
+            :spec="specText"
+            v-bind="options"
+          />
+          <KEmptyState
+            v-show="isCleared"
+            class="editor-container-state"
+            message="	Paste or upload an API specification to generate documentation."
+            title="API documentation"
+          >
+            <template #icon>
+              <VisibilityIcon decorative />
+            </template>
+          </KEmptyState>
+        </div>
       </template>
     </SplitPane>
     <DropzoneModal v-if="isOverDropZone" />
@@ -183,12 +189,14 @@ import { ChevronDoubleLeftIcon, ChevronDoubleRightIcon, ChevronDownIcon, UploadI
 import { KUI_COLOR_TEXT_NEUTRAL } from '@kong/design-tokens'
 
 import useApiDocOptions from '@/composables/useApiDocOptions'
+import useSpecRendererTheme from '@/composables/useSpecRendererTheme'
 import useToaster from '@/composables/useToaster'
 import { loadSpecFromLocalStorage, saveSpecToLocalStorage, clearLocalStorageKey } from '@/utils/storage'
 
 import DropzoneModal from '@/components/DropzoneModal.vue'
 import SettingsModal from '@/components/SettingsModal.vue'
 import SpecEditor from '@/components/SpecEditor.vue'
+import ThemeSelector from '@/components/ThemeSelector.vue'
 import KongLogo from '@/components/KongLogo.vue'
 
 // sample specifications
@@ -263,6 +271,7 @@ const isCleared = ref(false)
 const isLoading = ref(true)
 
 const { options } = useApiDocOptions()
+const { themeAttributes } = useSpecRendererTheme()
 const { toaster } = useToaster()
 
 const showEditorPane = ref(isMobile.value ? false : true)
@@ -478,6 +487,14 @@ body {
       position: absolute;
       visibility: hidden;
     }
+  }
+
+  // Wraps the spec-renderer preview so the sample themes (scoped by
+  // `data-spec-renderer-theme`) only restyle the preview, not the editor chrome.
+  .spec-preview-container {
+    // Follow the theme's background so dark themes leave no light strip below the content
+    background-color: var(--kui-spec-renderer-color-background, transparent);
+    min-height: 100%;
   }
 
   .toolbar-title {
