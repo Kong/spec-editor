@@ -34,7 +34,7 @@
     "@kong/stylelint-plugin-design-tokens": "^2.1.0",
     "@shikijs/monaco": "^4.6.1",
     "@stoplight/types": "^14.1.1",
-    "@stylistic/stylelint-plugin": "^5.3.1",
+    "@stylistic/stylelint-plugin": "^6.0.2",
     "@types/node": "^26.6.11",
     "@vitejs/plugin-vue": "^6.0.11",
     "@vitest/ui": "^5.1.2",
