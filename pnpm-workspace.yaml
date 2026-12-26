@@ -34,6 +34,8 @@ overrides:
   '@stoplight/spectral-rulesets@<1.23.1': ^1.23.1
   # spectral-rulesets only asks for spectral-formats ^1.8.1, which has no oas3_2 format
   '@stoplight/spectral-formats@>=1.8.1 <1.9.0': ^1.9.0
+  domutils@>=1.3.0 <=4.0.2: ^4.1.0
+  es-toolkit@>=1.26.0 <1.53.1: ^1.53.1
 strictPeerDependencies: false
 autoInstallPeers: true
 sideEffectsCache: false # Ensure the postinstall script of the lefthook package is executed and hooks are installed'

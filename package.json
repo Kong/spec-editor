@@ -19,6 +19,7 @@
     "@kong/kongponents": "^9.66.19",
     "@kong/spec-renderer": "^1.120.0",
     "@stoplight/spectral-core": "^1.24.1",
+    "@stoplight/spectral-ref-resolver": "^1.0.5",
     "@stoplight/spectral-ruleset-bundler": "^1.8.0",
     "@vueuse/core": "^14.4.0",
     "vue": "^3.5.47"
