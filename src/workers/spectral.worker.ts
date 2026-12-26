@@ -1,4 +1,5 @@
 import { Spectral } from '@stoplight/spectral-core'
+import { Resolver } from '@stoplight/spectral-ref-resolver'
 import { DiagnosticSeverity } from '@stoplight/types'
 import { bundleAndLoadRuleset } from '@stoplight/spectral-ruleset-bundler/with-loader'
 
@@ -25,9 +26,14 @@ ctx.addEventListener('message', async (event) => {
   }
 
   try {
-    const spectral = new Spectral()
+    // Block external $ref fetches from untrusted specs; local #/... refs still resolve
+    const spectral = new Spectral({ resolver: new Resolver({ resolvers: {}, dereferenceRemote: false }) })
+    // The ruleset is static and needs no network access
+    const blockedFetch = async (url: string) => {
+      throw new Error(`Network access is disabled for ruleset loading: ${url}`)
+    }
     // @ts-expect-error: allow mock fetch and fs
-    await spectral.setRuleset(await bundleAndLoadRuleset('/.spectral.yaml', { fs: mockFs, fetch }))
+    await spectral.setRuleset(await bundleAndLoadRuleset('/.spectral.yaml', { fs: mockFs, fetch: blockedFetch }))
 
     const parsedInput = language === 'json' ? JSON.parse(rawText) : rawText
     const results = await spectral.run(parsedInput)

@@ -232,6 +232,9 @@ importers:
       '@stoplight/spectral-core':
         specifier: ^1.24.1
         version: 1.24.1
+      '@stoplight/spectral-ref-resolver':
+        specifier: ^1.0.5
+        version: 1.0.5
       '@stoplight/spectral-ruleset-bundler':
         specifier: ^1.8.0
         version: 1.8.0
